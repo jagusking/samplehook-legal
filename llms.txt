@@ -1,13 +1,21 @@
 # SampleHook
 
-> SampleHook is an iPhone app (iOS 17+) that turns a hummed, sung or rapped idea, or typed lyrics, into an AI vocal sample in a chosen key and tempo. It returns an isolated vocal stem in about 90 seconds for use in an MPC, Maschine or any DAW, including Logic Pro (export the WAV and drag it in). Free to try; Pro adds more generations and a commercial release license.
+> SampleHook is an iPhone app (iOS 17+) for beatmakers. Hum, sing or rap a few bars with words, or type lyrics, and an AI singer performs those words in the genre, voice, mood, key and tempo you pick. It returns an isolated vocal stem in about 90 seconds for an MPC, Maschine or any DAW, including Logic Pro (export the WAV and drag it in). It keeps your words, key and tempo; the AI writes its own melody, so it does not copy the tune you hummed. Free to try with one free vocal a month; Pro (monthly or annual) adds 120 credits a month and a commercial release license.
 
 ## Pages
 
-- [Home](https://samplehook.app/): what the app does, how it works, pricing, FAQ
+- [Home](https://samplehook.app/): real audio examples (unedited takes and one used in a song), how it works, options, pricing, FAQ
+- [How to turn a hum into a vocal sample on iPhone](https://samplehook.app/turn-humming-into-a-vocal-sample): step by step, what it keeps from your hum and what it doesn't, tips, other ways to get a vocal sample, release license; updated 2026-12-01
 - [Does Suno Bridge work with Logic Pro?](https://samplehook.app/suno-bridge-logic): no, Bridge (beta, Nov 13, 2026) is Ableton Live 12 on Mac only; options for Logic users, updated 2026-11-19
 - [Privacy Policy](https://samplehook.app/privacy)
 - [Terms of Use](https://samplehook.app/terms)
+
+## Options in the app
+
+- Genres: hip-hop, R&B, trap, drill, Afrobeats, gospel, soul, house, lo-fi
+- Voices: male tenor, female alto, male falsetto, female falsetto, choir, baritone
+- Delivery: sung, rapped, ad-lib. Layers: solo or harmonies. Length: 2, 4 or 8 bars
+- Conform to beat: renders a take to a target key and BPM as a new WAV
 
 ## App
 
